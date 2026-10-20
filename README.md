@@ -1,6 +1,6 @@
 # Профессионалы будущего
 
-Сквозной командный проект по дисциплине «Введение в профессиональную деятельность» (направление 09.03.04).
+Сквозной командный проект по дисциплине «Введение в профессиональную деятельность» (направление 09.05.01).
 
 ## О проекте
 
@@ -10,27 +10,28 @@
 
 ## Состав команды
 
-| Участник | Роль | GitHub |
-|---|---|---|
-| Пшеничников А. | Специалист по тестированию | [@inheavenn88](https://github.com/inheavenn88) |
-| Ромашкина А. | Исследователь | [@romaskinaalisa](https://github.com/romaskinaalisa) |
-| Свидерская В. | Специалист по данным | [@lera267](https://github.com/lera267) |
-| Сероштанов Я. | Руководитель разработки | [@Yaroslav-2008](https://github.com/Yaroslav-2008) |
-| Смирнов Я. | Программист и архитектор ПО | [@Ceepward](https://github.com/Ceepward) |
+|Участник|Роль|GitHub|
+|-|-|-|
+|Пшеничников А.|Специалист по тестированию|[@inheavenn88](https://github.com/inheavenn88)|
+|Ромашкина А.|Исследователь|[@romaskinaalisa](https://github.com/romaskinaalisa)|
+|Свидерская В.|Специалист по данным|[@lera267](https://github.com/lera267)|
+|Сероштанов Я.|Руководитель разработки|[@Yaroslav-2008](https://github.com/Yaroslav-2008)|
+|Смирнов Я.|Программист и архитектор ПО|[@Ceepward](https://github.com/Ceepward)|
 
 ## Документы
 
-- [Правила взаимодействия в команде](docs/team-contract.md)
-- [Распределение ролей](docs/roles-and-responsibilities.md)
-- [Матрица RACI](docs/raci-matrix.md)
+* [Правила взаимодействия в команде](docs/team-contract.md)
+* [Распределение ролей](docs/roles-and-responsibilities.md)
+* [Матрица RACI](docs/raci-matrix.md)
 
 ## Практические работы
 
 Отчёты лежат в папке [practical-works](practical-works/) и добавляются по мере выполнения.
 
-- [Практическая работа 1. Команда, роли, RACI](practical-works/practical-work-01/report.md)
-- [Практическая работа 2. Репозиторий и Git](practical-works/practical-work-02/report.md)
+* [Практическая работа 1. Команда, роли, RACI](practical-works/practical-work-01/report.md)
+* [Практическая работа 2. Репозиторий и Git](practical-works/practical-work-02/report.md)
 
 ## Прототип
 
 Ссылка появится после выполнения СР6.
+
